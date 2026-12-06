@@ -78,8 +78,8 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
 
     testImplementation("org.mockbukkit.mockbukkit:mockbukkit-v26.2:4.117.0")
-    testImplementation("org.mockito:mockito-core:5.24.0")
-    mockitoAgent("org.mockito:mockito-core:5.24.0") { isTransitive = false }
+    testImplementation("org.mockito:mockito-core:5.25.0")
+    mockitoAgent("org.mockito:mockito-core:5.25.0") { isTransitive = false }
 }
 
 tasks.test {
@@ -100,7 +100,7 @@ testing {
                 implementation(sourceSets.main.get().output)
                 implementation(sourceSets.test.get().output)
                 implementation("org.mockbukkit.mockbukkit:mockbukkit-v26.2:4.117.0")
-                implementation("org.mockito:mockito-core:5.24.0")
+                implementation("org.mockito:mockito-core:5.25.0")
                 implementation("io.papermc.paper:paper-api:26.2.build.132-stable")
             }
 
